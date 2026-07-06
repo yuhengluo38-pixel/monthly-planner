@@ -1,0 +1,16 @@
+appId: com.monthly-planner.app
+productName: 月度计划
+directories:
+  buildResources: resources
+  output: release
+files:
+  - out/**/*
+mac:
+  category: public.app-category.productivity
+  icon: resources/icon.png
+  target:
+    - dmg
+    - zip
+dmg:
+  title: 月度计划安装
+  icon: resources/icon.png
